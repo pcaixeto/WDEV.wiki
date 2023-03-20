@@ -8,13 +8,13 @@ Primeiro busca um animal de sua preferência. A plataforma do PetHarbour exibe o
 # Casos de Uso:
 
 ***
-Registrar um animal
+* Registrar um animal<br><br>
 O resgatador envia fotos e dados do animal resgatado da rua para a plataforma do PetHarbour, que realiza a publicação.
 
-* Buscar um animal
+* Buscar um animal<br><br>
 O adotante busca um animal de sua preferência na plataforma do PetHarbour, utilizando busca textual ou filtros (por exemplo espécie, raça, tamanho, etc.
 
-* Escolher um animal
+* Escolher um animal<br><br>
 O adotante seleciona um animal que deseja adotar.
 
 Preencher formulário de adoção
