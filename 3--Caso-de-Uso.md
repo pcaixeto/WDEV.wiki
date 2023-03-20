@@ -33,6 +33,5 @@ Confirmar adoção
 Para finalizar, ambos resgatador e adotante devem confirmar a adoção do animal.
 
 # Diagrama de Caso de Uso:
-![image](https://user-images.githubusercontent.com/32944009/226221998-3d186990-9bbd-47c8-8a6d-120496482c4d.png)
 ![image](https://user-images.githubusercontent.com/32944009/226222960-7a435530-aa9a-4319-9cec-4329bb229b63.png)
 
