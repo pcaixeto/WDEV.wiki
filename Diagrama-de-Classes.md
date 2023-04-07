@@ -8,7 +8,7 @@
 | Email | Email do usuário |
 | Telefone | Telefone do usuário |
 | Localização | Cidade e estado do usuário |
-| ------------- | ------------- |
+
 | Métodos | Descrição |
 | ------------- | ------------- |
 | registrarAnimal() | Registrar um animal resgatado |
