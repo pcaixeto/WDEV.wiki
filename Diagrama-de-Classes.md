@@ -1,6 +1,6 @@
 ## **Dicionário**
 
-## Dicionário
+
 ### Usuário
 | Atributos | Descrição |
 | ------------- | ------------- |
